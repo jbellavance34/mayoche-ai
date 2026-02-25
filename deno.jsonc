@@ -1,0 +1,6 @@
+{
+  "deploy": {
+    "org": "mayoche",
+    "app": "mayoche"
+  }
+}
